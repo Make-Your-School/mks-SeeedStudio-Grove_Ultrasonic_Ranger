@@ -1,7 +1,5 @@
 # Ultraschall Entfernungsmesser
 
-> **Hinweis:** dieses Beispiel wurde noch nicht mit dem Ultraschall Sensor getestet.
-
 Der Sensor misst den Abstand zu einem Hindernis.
 
 > **Achtung - richtige Library wählen!**
@@ -14,6 +12,7 @@ Der Sensor misst den Abstand zu einem Hindernis.
 - installiere die Library `Grove Ultrasonic Ranger` von *Seeed Studio* mit dem Library-Manager
 - lade den Beispiel-Code auf den Arduino
 - halte deine Hand vor den Sensor
+- eine Hand wird nur bis etwa 70 cm erkannt - für größere Abstände brauchst du ein größeres Ziel
 
 ## Serieller Monitor
 

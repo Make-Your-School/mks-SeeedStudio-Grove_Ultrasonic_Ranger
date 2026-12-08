@@ -28,8 +28,8 @@ void loop() {
     // messe den Abstand in cm (ungefähr 0 bis 400)
     long abstand = entfernungsSensor.MeasureInCentimeters();
 
-    Serial.print("Abstand: ");
-    Serial.print(abstand);
-    Serial.println(" cm");
+    // Name:Wert, mit Komma getrennt - so versteht es auch der Serielle Plotter
+    Serial.print("Abstand_cm:");
+    Serial.println(abstand);
     delay(wartezeit);
 }

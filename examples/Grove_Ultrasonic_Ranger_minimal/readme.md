@@ -19,4 +19,9 @@ Der Sensor misst den Abstand zu einem Hindernis.
 
 - öffne den Seriellen Monitor
 - stelle die Geschwindigkeit auf 115200 ein
-- dort erscheint der Abstand, z.B. `Abstand: 23 cm`
+- dort erscheint der Abstand, z.B. `Abstand_cm:23`
+
+## Serieller Plotter
+
+Du kannst die Werte auch als Kurve ansehen: schließe den Seriellen Monitor und öffne in der
+Arduino IDE unter _Werkzeuge_ den _Seriellen Plotter_ (Geschwindigkeit 115200).

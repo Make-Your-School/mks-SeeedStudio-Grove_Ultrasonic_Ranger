@@ -1,3 +1,5 @@
+// minimal Beispiel für den Ultraschall Entfernungsmesser.
+// für eine Anleitung schaue in die readme.md Datei.
 
 #include "Ultrasonic.h"
 

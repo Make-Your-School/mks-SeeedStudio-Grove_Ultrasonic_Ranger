@@ -1,5 +1,7 @@
 # Ultraschall Entfernungsmesser
 
+> **Hinweis:** dieses Beispiel wurde noch nicht mit dem Ultraschall Sensor getestet.
+
 Der Sensor misst den Abstand zu einem Hindernis.
 
 > **Achtung - richtige Library wählen!**
@@ -17,4 +19,4 @@ Der Sensor misst den Abstand zu einem Hindernis.
 
 - öffne den Seriellen Monitor
 - stelle die Geschwindigkeit auf 115200 ein
-- dort erscheint der Abstand in Inch und in cm
+- dort erscheint der Abstand, z.B. `Abstand: 23 cm`

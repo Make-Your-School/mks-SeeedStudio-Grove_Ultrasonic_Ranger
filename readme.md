@@ -16,6 +16,8 @@ repo_part: "Grove_Ultrasonic_Ranger"
 product_url: "https://wiki.seeedstudio.com/Grove-Ultrasonic_Ranger/"
 clone_url: "https://github.com/Make-Your-School/mks-SeeedStudio-Grove_Ultrasonic_Ranger.git"
 embedded_example_file: "examples/Ultraschall_Entfernungssensor-minimal/Ultraschall_Entfernungssensor-minimal.ino"
+arduino_libraries:
+    - 'Grove Ultrasonic Ranger'
 status: 'active'
 difficulty: 'recommend'
 ---

@@ -21,7 +21,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Grove_Ultrasonic_Ranger_minimal.ino");
+    Serial.println("Ultraschall_Entfernungssensor-minimal.ino");
 }
 
 void loop() {
